@@ -1,10 +1,12 @@
 # SCRIPT.md — «Як схуднути за 5 хвилин»
+
 **Канал:** Не перекач | **Формат:** ~5:00 хв | **Знаків нарації (без тегів):** ~4 900
 **Наратор:** Зеленський-архетип, латинь + тюремна феня | **Тон:** постіронічна сатира, 4-та стіна ніколи не ламається
 
 ---
 
 ### Сцена 1: Інтро — In Medias Res
+
 **Тривалість:** ~20s | **Знаків нарації:** ~370 | **Retention device:** Double Hook + Thumbnail Sync + Authority Plant
 **Таймстемп:** 0:00–0:20 | **Tier:** PREMIUM
 
@@ -52,16 +54,19 @@
 **Transition OUT:** J-cut (audio of Scene 2 begins)
 
 #### 🎵 Аудіо
+
 **Music:** Low cinematic drone in D minor, building tension, minimal percussion — single deep kick on "Наука"
 **SFX:** Digital beep of scale ticking down (Clip 1); metallic gym ambient hum; dramatic silence after "Наука"
 
 #### 📊 Retention
+
 **Device:** Double Hook + Thumbnail Sync
 **Note:** Scale visual syncs with thumbnail promise. Immediate result shown before explanation creates Curiosity Gap. "Три методи" plants Zeigarnik triple loop.
 
 ---
 
 ### Сцена 2: Легітимація — Scientia est potentia
+
 **Тривалість:** ~40s | **Знаків нарації:** ~600 | **Retention device:** Curiosity Gap + Hyper-Specificity + Open Loop D (micro)
 **Таймстемп:** 0:20–1:00 | **Tier:** PREMIUM
 
@@ -129,16 +134,19 @@
 **Transition OUT:** J-cut
 
 #### 🎵 Аудіо
+
 **Music:** Pseudo-academic orchestral underscore, cellos in C minor with subtle ironic grandeur; builds slightly on "regina scientiarum"
 **SFX:** Vibration platform buzz (Clip 1); scale tap sound (Clip 2); book page turning (Clip 4); reverberant hall echo (Clip 3)
 
 #### 📊 Retention
+
 **Device:** Curiosity Gap + Hyper-Specificity
 **Note:** Visual escalation from mundane (cling film comedy) to pseudo-sacred (scale on podium, temple gym) mirrors the narration's authority arc. Three pedestals visually plant the triple-method structure for Zeigarnik retention.
 
 ---
 
 ### Сцена 3: Метод 1 — Gravitatio Mentalis
+
 **Тривалість:** ~70s | **Знаків нарації:** ~950 | **Retention device:** Open Loop A + Sophistry Reveal + Narrative Transportation + Pattern Interrupt
 **Таймстемп:** 1:00–2:10 | **Tier:** PREMIUM
 
@@ -249,16 +257,19 @@
 **Transition OUT:** J-cut
 
 #### 🎵 Аудіо
+
 **Music:** Mysterious pseudo-scientific ambient in E minor, theremin-like synth pad, building tension; drops to silence on "ЗМІНЮЄТЬСЯ"
 **SFX:** Stone impact for Latin title reveal (Clip 1); marble echo (Clip 2); scale number flickering electronic glitch (Clips 3, 6); bubble pop sparkle (Clip 4); dramatic silence before crash zoom
 
 #### 📊 Retention
+
 **Device:** Narrative Transportation + Pattern Interrupt
 **Note:** Visual escalation from mystical (Greek statue) through quantum (eye reflection) to payoff (number change) mirrors sophistic argument structure. Crash zoom on number change is the Pattern Interrupt at 1:10 mark. Pie chart provides pseudo-authority visual.
 
 ---
 
 ### Сцена 4: Кліффхенгер 1
+
 **Тривалість:** ~15s | **Знаків нарації:** ~240 | **Retention device:** Open Loop B + Pattern Interrupt + Escalation
 **Таймстемп:** 2:10–2:25 | **Tier:** PREMIUM
 
@@ -291,16 +302,19 @@
 **Transition OUT:** J-cut
 
 #### 🎵 Аудіо
+
 **Music:** Shepard tone begins — ascending synth that never resolves, building forward momentum into Method 2
 **SFX:** Deep metallic resonance of barbell settling in rack (Clip 2); corridor echo (Clip 1)
 
 #### 📊 Retention
+
 **Device:** Open Loop B + Escalation
 **Note:** Two-door visual concretizes the method comparison. Barbell tease plants the ego lift climax (Close Loop B material). Shepard tone in audio creates subliminal forward pull across the mid-video retention danger zone.
 
 ---
 
 ### Сцена 5: Метод 2 — Velocitas Metabolica Productiva
+
 **Тривалість:** ~90s | **Знаків нарації:** ~1 100 | **Retention device:** Escalation + Social Commentary + Pattern Interrupt Audio
 **Таймстемп:** 2:25–3:55 | **Tier:** ECONOMY (scenes 4+), but first clip at ~2:25 still PREMIUM
 
@@ -417,16 +431,19 @@
 **Transition OUT:** J-cut
 
 #### 🎵 Аудіо
+
 **Music:** Uptempo electronic productivity music, lo-fi beats meets corporate presentation, in A minor; accelerates during tab enumeration then cuts to silence on "catabolismus"
 **SFX:** Browser tab opening sounds rapid-fire (Clips 4, 7); keyboard clacking (Clip 5); notification chime cascade (Clip 6); single dramatic "ding" on "Олег підтверджує"
 
 #### 📊 Retention
+
 **Device:** Escalation + Social Commentary + Pattern Interrupt Audio
 **Note:** Visual shift from gym to office is the Pattern Interrupt at 2:10. Tab-scrolling rapid montage at 2:35 mirrors narration's rapid-fire enumeration. The person-in-gym-with-laptop visual concretizes the absurdist premise. Relatable "40 tabs" imagery drives social commentary engagement.
 
 ---
 
 ### Сцена 6: Кліффхенгер 2
+
 **Тривалість:** ~15s | **Знаків нарації:** ~250 | **Retention device:** Open Loop C + False Resolution + Shepard Tone Plant
 **Таймстемп:** 3:55–4:10 | **Tier:** ECONOMY
 
@@ -459,16 +476,19 @@
 **Transition OUT:** J-cut
 
 #### 🎵 Аудіо
+
 **Music:** Shepard tone intensifies — perpetually ascending synth drone, now layered with deep sub-bass; cuts abruptly at scene end
 **SFX:** Scale beep (Clip 1); metallic weight plate resonance building (Clip 2); heartbeat-like low percussion
 
 #### 📊 Retention
+
 **Device:** Open Loop C + Shepard Tone Plant
 **Note:** Scale showing -3 creates visual False Resolution (promised 5, showing 3). Barbell reveal crane shot builds physical anticipation for ego lift climax. Shepard tone in audio creates irresistible forward momentum across the 3:55 mark — the critical retention cliff.
 
 ---
 
 ### Сцена 7: Метод 3 — Ego Lift Purgatorius
+
 **Тривалість:** ~80s | **Знаків нарації:** ~900 | **Retention device:** Close Loop A + Comedic Peak + Emotional Peak + Emotional Contagion
 **Таймстемп:** 4:10–5:30 | **Tier:** PREMIUM (exception — egolifting climax)
 
@@ -579,16 +599,19 @@
 **Transition OUT:** J-cut
 
 #### 🎵 Аудіо
+
 **Music:** Epic orchestral build in D minor — brass, timpani, rising strings; COMPLETE SILENCE at "Purgatio" for 2 beats; then resolves into warm golden chord
 **SFX:** Barbell chalk explosion (Clip 5); metallic impact of weight plates (Clips 3, 4); energy burst whoosh (Clip 6); reverberant gym echo throughout; heartbeat percussion under orbit shot
 
 #### 📊 Retention
+
 **Device:** Close Loop A + Emotional Peak + Emotional Contagion
 **Note:** This is the cinematic peak of the video. Orbit shot around barbell establishes the "sacred object" motif. Crash zoom on grip is Pattern Interrupt at 4:10. Low-angle heroic framing triggers emotional contagion — viewer feels the "triumph" even knowing it is sophistry. Pull-back cathedral reveal is the emotional resolution of the entire ego lift arc.
 
 ---
 
 ### Сцена 8: Кульмінація — Ego Lift
+
 **Тривалість:** ~35s | **Знаків нарації:** ~400 | **Retention device:** In Medias Res Resolution + Close Loop B + Close Loop C + Dopamine Flush
 **Таймстемп:** 5:30–6:05 | **Tier:** PREMIUM (exception — egolifting climax)
 
@@ -666,16 +689,19 @@
 **Transition OUT:** L-cut (narration continues into Scene 9)
 
 #### 🎵 Аудіо
+
 **Music:** COMPLETE SILENCE during lift (Clips 2-3); single deep orchestral chord on "Підняв"; silence again on scale; triumphant warm brass chord on "Мінус п'ять"; crescendo into "Veni, vidi, vici"
 **SFX:** Chalk dust explosion (Clip 1); barbell metallic clang on floor after lift (Clip 3); scale beep settling (Clip 4); reverberant gym silence throughout
 
 #### 📊 Retention
+
 **Device:** In Medias Res Resolution + Dopamine Flush
 **Note:** This scene closes the loop opened in Scene 1 (scale showing -5). The deliberate silence during the lift maximizes dramatic tension — viewer holds breath. Match cut from barbell to scale is the narrative bridge from method to "proof." Pull-back hero shot triggers dopamine release through vicarious triumph. All three open loops (A, B, C) close here.
 
 ---
 
 ### Сцена 9: Наукова конклюзія
+
 **Тривалість:** ~45s | **Знаків нарації:** ~550 | **Retention device:** Sophistry Finale + Narrative Closure + Close Loop D
 **Таймстемп:** 6:05–6:50 | **Tier:** ECONOMY
 
@@ -762,16 +788,19 @@
 **Transition OUT:** J-cut
 
 #### 🎵 Аудіо
+
 **Music:** Academically solemn orchestral recap — restrained strings in G major, warmth and resolution; quiet piano note on "Ніколи"
 **SFX:** Gentle reverberant echo throughout (lecture hall acoustics); scale display beep on "-5" (Clip 5)
 
 #### 📊 Retention
+
 **Device:** Sophistry Finale + Narrative Closure
 **Note:** Rapid visual recap of all three methods (quantum particles, holographic brain, gravitational rings) reinforces structure and creates satisfaction of completion. Scale showing -5 for the third time is the definitive "proof" visual. Final pull-back shot between barbell and scale provides emotional closure with a moment of unexpected sincerity that deepens engagement for the CTA.
 
 ---
 
 ### Сцена 10: Аутро — Subscriptio Gloriae
+
 **Тривалість:** ~30s | **Знаків нарації:** ~350 | **Retention device:** Ironic CTA + Subscribe Hook + Shepard Tone Resolution
 **Таймстемп:** 6:50–7:20 | **Tier:** ECONOMY
 
@@ -832,10 +861,12 @@
 **Transition OUT:** fade to black
 
 #### 🎵 Аудіо
+
 **Music:** Warm resolution in G major — the Shepard tone finally resolves into a satisfying chord; gentle lo-fi beat underneath CTA; cuts to silence on "Не перекач"
 **SFX:** Gentle gym ambient hum (Clip 1); book thud (Clip 3); final dramatic silence after "не недокач"
 
 #### 📊 Retention
+
 **Device:** Ironic CTA + Subscribe Hook
 **Note:** Open doorway visual for next video plants curiosity for "Musculus Explosivus Instantaneus." Closed book = forbidden knowledge = subscribe hook. Final triptych (scale + barbell + book) creates a brand visual signature. Shepard tone resolution in audio provides satisfying conclusion that rewards viewers who stayed to the end.
 
@@ -843,29 +874,34 @@
 
 ## Метадані скрипту
 
-| Параметр | Значення |
-|---|---|
-| Загальна тривалість нарації | ~5:00 хв (440 сек текст, ~300 сек монтаж) |
-| Знаків нарації (без тегів) | ~5 710 |
-| Слів нарації | ~780 |
-| Латинських фраз | 12 |
-| Відкритих петель | 4 (A, B, C, D) — всі закриті |
-| Соціальний коментар | mindfulness/інфобізнес, токсична продуктивність, культ валідації |
-| Логічні хиби | equivocation, false analogy, causa non causa |
+
+| Параметр                    | Значення                                                         |
+| --------------------------- | ---------------------------------------------------------------- |
+| Загальна тривалість нарації | ~5:00 хв (440 сек текст, ~300 сек монтаж)                        |
+| Знаків нарації (без тегів)  | ~5 710                                                           |
+| Слів нарації                | ~780                                                             |
+| Латинських фраз             | 12                                                               |
+| Відкритих петель            | 4 (A, B, C, D) — всі закриті                                     |
+| Соціальний коментар         | mindfulness/інфобізнес, токсична продуктивність, культ валідації |
+| Логічні хиби                | equivocation, false analogy, causa non causa                     |
+
 
 ## Метадані відеогенерації
 
-| Параметр | Значення |
-|---|---|
-| Загальна кількість кліпів | 51 |
-| Sora 2 Quality кліпів | 20 (Сцени 1–4, 7–8 — premium + egolifting exception) |
-| Kling Professional кліпів | 8 (Сцени 1–5 — premium tier) |
-| Kling Standard кліпів | 8 (Сцени 5–7, 9–10 — economy tier) |
-| Flow Veo 3.1 Quality кліпів | 2 (Сцени 2–3 — premium atmospheric) |
-| Flow Veo 3.1 Fast кліпів | 13 (Сцени 5–6, 9–10 — economy, FREE) |
-| Premium tier кліпів | 30 (59%) |
-| Economy tier кліпів | 21 (41%) |
-| Безкоштовних кліпів (Flow Fast) | 13 (25%) |
-| Середня тривалість кліпу | 5.7s |
-| Загальна тривалість візуалу | ~291s |
-| Кліпів на сцену (середнє) | 5.1 |
+
+| Параметр                        | Значення                                             |
+| ------------------------------- | ---------------------------------------------------- |
+| Загальна кількість кліпів       | 51                                                   |
+| Sora 2 Quality кліпів           | 20 (Сцени 1–4, 7–8 — premium + egolifting exception) |
+| Kling Professional кліпів       | 8 (Сцени 1–5 — premium tier)                         |
+| Kling Standard кліпів           | 8 (Сцени 5–7, 9–10 — economy tier)                   |
+| Flow Veo 3.1 Quality кліпів     | 2 (Сцени 2–3 — premium atmospheric)                  |
+| Flow Veo 3.1 Fast кліпів        | 13 (Сцени 5–6, 9–10 — economy, FREE)                 |
+| Premium tier кліпів             | 30 (59%)                                             |
+| Economy tier кліпів             | 21 (41%)                                             |
+| Безкоштовних кліпів (Flow Fast) | 13 (25%)                                             |
+| Середня тривалість кліпу        | 5.7s                                                 |
+| Загальна тривалість візуалу     | ~291s                                                |
+| Кліпів на сцену (середнє)       | **5.1**                                              |
+
+
